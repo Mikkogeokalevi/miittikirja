@@ -2778,6 +2778,13 @@ function showVisitorModalWithLang(nick, history, stats) {
         badgeEl.insertAdjacentElement('afterend', reactRow);
     }
 
+    // Lokivihko-banneri suoraan "Hyvä meininki!" -merkin alle — dynaamiset
+    // lohkot lisätään badgeEl:n perään, joten viimeisenä siirretty jää ylimmäksi
+    const adBanner = document.querySelector('.up-ad-banner');
+    if (adBanner && adBanner.previousElementSibling !== badgeEl) {
+        badgeEl.insertAdjacentElement('afterend', adBanner);
+    }
+
     // --- KÄVIJÄPASSIT: kaikki sarjat joissa vieras on leimoja (muistokortin alle) ---
     // Nykyisen miitin sarja näkyy auki; muut passit avattavan lohkon taakse.
     document.querySelectorAll('.visitor-passport, .visitor-passport-details').forEach(el => el.remove());

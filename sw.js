@@ -1,4 +1,4 @@
-const SW_VERSION = 'mk-sw-7.84.5';
+const SW_VERSION = 'mk-sw-7.84.6';
 const RUNTIME_CACHE = `${SW_VERSION}-runtime`;
 
 self.addEventListener('install', (event) => {
