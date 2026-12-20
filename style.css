@@ -3895,6 +3895,10 @@ html.mk-lite .visitor-badge-chip { animation: none !important; }
 .qe-item-q { flex: 1; font-size: 0.95em; }
 .qe-item-a { color: #2e7d32; font-size: 0.9em; margin-top: 2px; }
 .qe-item-btns { display: flex; gap: 4px; flex-shrink: 0; }
+/* Lokivihkomainos vieraan tilastomodaalin ylälaidassa */
+.up-ad-banner { display: block; margin: -4px 0 14px; border-radius: 12px; overflow: hidden; box-shadow: 0 3px 12px rgba(0,0,0,0.2); transition: transform 0.15s ease; }
+.up-ad-banner:active { transform: scale(0.98); }
+.up-ad-banner img { display: block; width: 100%; height: auto; }
 @media (max-width: 700px) {
     .wq-q { font-size: 1.3em; }
     .wq-opt { font-size: 1em; padding: 9px 12px; }
